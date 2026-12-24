@@ -12,3 +12,5 @@ Keys (original keypad on the left, keyboard on the right):
     A 0 B F      Z X C V
 
 Escape quits. Display wait quirks are not implemented, so some ROMs flicker.
+
+Moved to GitHub from my old disks in October 2026.
